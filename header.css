@@ -1,0 +1,36 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header{
+    justify-content: space-between;
+    padding: 16px 64px;
+    position : fixed;
+    top: 0;
+    width: 100%;
+    /*on peut rendre la transition plus smooth*/
+    background-color: transparent;
+    transition: background-color 0.6s linear;
+}
+a{
+    color: #fff;
+    text-decoration: none;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+header nav{
+    gap: 16px
+}
+.hero{
+    background-image: url("/images/bg-nuit.jpg");
+    height: 80vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.header-color{
+    background-color: black;
+}
