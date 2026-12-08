@@ -30,7 +30,7 @@ header{
 /*CSS du bouton*/
 /* From Uiverse.io by tarantino421 */ 
 .buttons__burger {
-  --size: 3rem;
+  --size: 1.9rem;
   --clr: #000;
   width: var(--size);
   height: calc(0.7 * var(--size));
