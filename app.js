@@ -88,7 +88,7 @@ leboutonSpecial.addEventListener("click",()=>{
 let rond = document.getElementById("rond")
 
 document.addEventListener("mousemove",(e)=>{
-    //dconsole.log(e)
+    console.log(e)
     // la position de ma souris est ici recuperable avec
     // e.clientX
     //e.clientY
